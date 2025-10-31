@@ -3,7 +3,7 @@ Example usage for Keenetic running 4.3
 1. You have to init your keenetic router with OPKG as described in official docs.
 2. After that go to shell and create folder for dns-proxy 
 `mkdir -p /opt/home/dns-proxy`
-3. Upload dns-proxy binary corresponding for your router cpu arch (mipsel or modern aarch64) to that folder `/opt/home/dns-proxy` with Keenetic Web GUI (look into Application storage)
+3. Upload dns-proxy binary corresponding for your router cpu arch (mipsle or modern aarch64) to that folder `/opt/home/dns-proxy` with Keenetic Web GUI (look into Application storage)
 4. Now go back to shell. Edit new file for init.d autostart service `/opt/etc/init.d/S99dnsproxy`
 ```
 #!/bin/sh
