@@ -10,7 +10,7 @@ Example usage for Keenetic running 4.3
 
 ENABLED=yes
 PROCS=dns-proxy
-ARGS="--log /opt/tmp/dns-proxy.log --pid /opt/var/run/dns-proxy.pid"
+ARGS="--config /opt/home/dns-proxy/config.yaml --log /opt/tmp/dns-proxy.log --pid /opt/var/run/dns-proxy.pid"
 PREARGS=""
 DESC=$PROCS
 PATH=/opt/sbin:/opt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/home/dns-proxy
